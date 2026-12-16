@@ -102,5 +102,3 @@ Desenvolvido por **Ana Beatriz Pereira Coletto**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7F00FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-beatriz-pereira-coletto)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anacoletto)
 ````[cite: 10, 11, 12, 13]
-
-É só clicar no botão de copiar no canto superior direito desta caixinha e colar direto lá no GitHub!
